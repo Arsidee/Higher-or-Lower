@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Higher or Lower</title>
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+  <a href="https://arsidee.github.io/Portfolio-Frontend-App/">Home</a>
+
+  <main>
+    <h1>Higher or Lower</h1>
+
+    <p>I'm thinking of a number between 1 and 100</p>
+
+    <div class="form-row">
+      <label for="guess-input">Guess:</label>
+      <input id="guess-input" type="number" min="1" max="100">
+    </div>
+
+    <button id="guess-btn">Guess</button>
+    <button id="reset-btn">Reset</button>
+
+    <p id="feedback"></p>
+
+    <div id="guesses-panel">
+      <h2>Guesses so far</h2>
+      <ol id="guesses-list"></ol>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
